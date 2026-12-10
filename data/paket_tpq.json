@@ -1,0 +1,87 @@
+[
+  {
+    "id": 1,
+    "name": "Online - Hemat",
+    "category": "Online",
+    "price": 150000,
+    "unit": "bulan",
+    "meetings": 4,
+    "frequency": "1x seminggu",
+    "description": "Paket belajar ngaji online lewat Zoom atau Google Meet dengan privat 1 lawan 1. Cocok untuk pemula yang ingin mulai pelan-pelan dengan jadwal santai.",
+    "features": [
+      "4 pertemuan (1x seminggu)",
+      "Privat 1 lawan 1",
+      "Catatan perkembangan"
+    ],
+    "image": "https://placehold.co/600x400/1B5E20/FFFFFF.png?text=Online+Hemat",
+    "is_popular": false
+  },
+  {
+    "id": 2,
+    "name": "Online - Reguler",
+    "category": "Online",
+    "price": 280000,
+    "unit": "bulan",
+    "meetings": 8,
+    "frequency": "2x seminggu",
+    "description": "Paket online paling diminati. Belajar dua kali seminggu dengan rekaman bacaan untuk diulang di rumah dan laporan bulanan lewat WhatsApp.",
+    "features": [
+      "8 pertemuan (2x seminggu)",
+      "Rekaman bacaan untuk diulang",
+      "Laporan bulanan via WhatsApp"
+    ],
+    "image": "https://placehold.co/600x400/1B5E20/FFFFFF.png?text=Online+Reguler",
+    "is_popular": true
+  },
+  {
+    "id": 3,
+    "name": "Online - Intensif",
+    "category": "Online",
+    "price": 520000,
+    "unit": "bulan",
+    "meetings": 16,
+    "frequency": "4x seminggu",
+    "description": "Paket online intensif empat kali seminggu, cocok untuk santri yang menargetkan tahfidz atau ingin cepat lancar membaca Al-Qur'an.",
+    "features": [
+      "16 pertemuan (4x seminggu)",
+      "Cocok untuk tahfidz",
+      "Laporan mingguan"
+    ],
+    "image": "https://placehold.co/600x400/1B5E20/FFFFFF.png?text=Online+Intensif",
+    "is_popular": false
+  },
+  {
+    "id": 4,
+    "name": "Tatap Muka - Reguler",
+    "category": "Tatap Muka",
+    "price": 450000,
+    "unit": "bulan",
+    "meetings": 8,
+    "frequency": "2x seminggu",
+    "description": "Guru datang langsung ke rumah santri di wilayah Kota Jambi dan sekitarnya. Pendampingan langsung membuat koreksi bacaan lebih mudah, nyaman untuk anak kecil dan lansia.",
+    "features": [
+      "8 pertemuan (2x seminggu)",
+      "Guru datang ke rumah",
+      "Laporan bulanan via WhatsApp"
+    ],
+    "image": "https://placehold.co/600x400/B8860B/FFFFFF.png?text=Tatap+Muka+Reguler",
+    "is_popular": false
+  },
+  {
+    "id": 5,
+    "name": "Tatap Muka - Intensif",
+    "category": "Tatap Muka",
+    "price": 800000,
+    "unit": "bulan",
+    "meetings": 16,
+    "frequency": "4x seminggu",
+    "description": "Pendampingan penuh empat kali seminggu di rumah santri. Cocok untuk program tahsin dan tahfidz yang butuh bimbingan intensif.",
+    "features": [
+      "16 pertemuan (4x seminggu)",
+      "Cocok untuk tahsin dan tahfidz",
+      "Laporan mingguan"
+    ],
+    "image": "https://placehold.co/600x400/B8860B/FFFFFF.png?text=Tatap+Muka+Intensif",
+    "is_popular": false
+  }
+]
