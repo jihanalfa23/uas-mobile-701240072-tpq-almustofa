@@ -1,7 +1,16 @@
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+import 'providers/cart_provider.dart';
 import 'screens/katalog_screen.dart';
 
-void main() => runApp(const TpqApp());
+void main() {
+  runApp(
+    ChangeNotifierProvider(
+      create: (_) => CartProvider(),
+      child: const TpqApp(),
+    ),
+  );
+}
 
 class TpqApp extends StatelessWidget {
   const TpqApp({super.key});
