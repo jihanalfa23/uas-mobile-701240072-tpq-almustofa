@@ -4,6 +4,7 @@ import '../services/api_service.dart';
 import '../widgets/cart_icon_button.dart';
 import '../widgets/paket_card.dart';
 import 'detail_screen.dart';
+import 'riwayat_screen.dart';
 
 class KatalogScreen extends StatefulWidget {
   const KatalogScreen({super.key});
@@ -35,7 +36,19 @@ class _KatalogScreenState extends State<KatalogScreen> {
     return Scaffold(
       appBar: AppBar(
         title: const Text('TPQ Al-Mustofa'),
-        actions: const [CartIconButton()],
+        actions: [
+          IconButton(
+            tooltip: 'Riwayat Pendaftaran',
+            icon: const Icon(Icons.history),
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (_) => const RiwayatScreen()),
+              );
+            },
+          ),
+          const CartIconButton(),
+        ],
       ),
       body: FutureBuilder<List<Paket>>(
         future: _future,
