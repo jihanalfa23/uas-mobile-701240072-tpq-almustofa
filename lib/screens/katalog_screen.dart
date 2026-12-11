@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 import '../models/paket.dart';
 import '../services/api_service.dart';
+import '../widgets/cart_icon_button.dart';
 import '../widgets/paket_card.dart';
+import 'detail_screen.dart';
 
 class KatalogScreen extends StatefulWidget {
   const KatalogScreen({super.key});
@@ -31,7 +33,10 @@ class _KatalogScreenState extends State<KatalogScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('TPQ Al-Mustofa')),
+      appBar: AppBar(
+        title: const Text('TPQ Al-Mustofa'),
+        actions: const [CartIconButton()],
+      ),
       body: FutureBuilder<List<Paket>>(
         future: _future,
         builder: (context, snapshot) {
@@ -121,7 +126,13 @@ class _KatalogScreenState extends State<KatalogScreen> {
                           return PaketCard(
                             paket: hasil[index],
                             onTap: () {
-                              // Tahap 3: pindah ke halaman detail
+                              Navigator.push(
+                                context,
+                                MaterialPageRoute(
+                                  builder: (_) =>
+                                      DetailScreen(paket: hasil[index]),
+                                ),
+                              );
                             },
                           );
                         },
