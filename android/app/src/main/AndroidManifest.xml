@@ -1,6 +1,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- DITAMBAHKAN: izin internet, wajib agar katalog memuat di APK release -->
+    <uses-permission android:name="android.permission.INTERNET"/>
     <application
-        android:label="tpq_almustofa"
+        android:label="TPQ Al-Mustofa"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
