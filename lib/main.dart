@@ -2,7 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'providers/cart_provider.dart';
 import 'providers/pendaftaran_provider.dart';
-import 'screens/katalog_screen.dart';
+import 'screens/splash_screen.dart';
+import 'theme/app_theme.dart';
 
 void main() {
   runApp(
@@ -24,11 +25,8 @@ class TpqApp extends StatelessWidget {
     return MaterialApp(
       title: 'TPQ Al-Mustofa',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        useMaterial3: true,
-        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF1B5E20)),
-      ),
-      home: const KatalogScreen(),
+      theme: AppTheme.light,
+      home: const SplashScreen(),
     );
   }
 }
