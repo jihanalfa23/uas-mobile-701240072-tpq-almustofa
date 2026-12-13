@@ -115,19 +115,30 @@ class _KatalogScreenState extends State<KatalogScreen> {
             children: [
               Row(
                 children: [
+                  // Logo TPQ di pojok kiri atas
                   Container(
-                    width: 46,
-                    height: 46,
-                    padding: const EdgeInsets.all(5),
+                    width: 52,
+                    height: 52,
+                    padding: const EdgeInsets.all(3),
                     decoration: BoxDecoration(
                       color: Colors.white,
                       shape: BoxShape.circle,
                       border: Border.all(color: AppColors.emas, width: 2),
                     ),
                     child: Image.asset(
-                      'assets/icon/icon.png',
+                      'assets/images/logo.png',
+                      fit: BoxFit.contain,
                       errorBuilder: (context, error, stackTrace) =>
-                          const Icon(Icons.menu_book, color: AppColors.hijau),
+                          const Center(
+                        child: Text(
+                          'TPQ',
+                          style: TextStyle(
+                            fontSize: 12,
+                            fontWeight: FontWeight.bold,
+                            color: AppColors.hijau,
+                          ),
+                        ),
+                      ),
                     ),
                   ),
                   const SizedBox(width: 12),
