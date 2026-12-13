@@ -117,9 +117,12 @@ class _KatalogScreenState extends State<KatalogScreen> {
                 children: [
                   // Logo TPQ di pojok kiri atas
                   Container(
-                    width: 52,
-                    height: 52,
-                    padding: const EdgeInsets.all(3),
+                    width: 56,
+                    height: 56,
+                    // Potong isi mengikuti bentuk lingkaran
+                    clipBehavior: Clip.antiAlias,
+                    // Padding agar sudut gambar tidak keluar lingkaran
+                    padding: const EdgeInsets.all(8),
                     decoration: BoxDecoration(
                       color: Colors.white,
                       shape: BoxShape.circle,

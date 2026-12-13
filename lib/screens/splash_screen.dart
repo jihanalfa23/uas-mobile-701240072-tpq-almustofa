@@ -140,7 +140,10 @@ class _SplashScreenState extends State<SplashScreen>
               Container(
                 width: 210,
                 height: 210,
-                padding: const EdgeInsets.all(12),
+                // Potong isi mengikuti bentuk lingkaran
+                clipBehavior: Clip.antiAlias,
+                // Padding cukup besar agar sudut gambar tidak keluar lingkaran
+                padding: const EdgeInsets.all(26),
                 decoration: BoxDecoration(
                   color: Colors.white,
                   shape: BoxShape.circle,
